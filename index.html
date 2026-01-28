@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>For My Love</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: url('background.jpg') no-repeat center center/cover;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: sans-serif;
+    }
+    .box {
+        background: rgba(255, 255, 255, 0.7);
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+    }
+    input {
+        padding: 10px;
+        width: 200px;
+        border-radius: 10px;
+        border: 1px solid #aaa;
+        margin-bottom: 10px;
+    }
+    button {
+        padding: 10px 20px;
+        border: none;
+        background: #ff7aa2;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>ادخلي الباسورد يا دودو ❤️</h2>
+    <input type="password" id="pass" placeholder="Password">
+    <br>
+    <button onclick="check()">دخول</button>
+</div>
+
+<script>
+function check() {
+    let p = document.getElementById("pass").value;
+    if (p === "my dodo") {
+        window.location.href = "love.html";
+    } else {
+        alert("الباسورد غلط يا دودو 🌸");
+    }
+}
+</script>
+
+</body>
+</html>
